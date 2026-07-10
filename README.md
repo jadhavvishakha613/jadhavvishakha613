@@ -5,9 +5,9 @@ I am a **Computer Engineering graduate** with a strong interest in **Artificial 
 📧 **Email:** **[jvishakha950@gmail.com](mailto:jvishakha950@gmail.com)**
 I am always open to discussing **entry-level roles, collaborations, and innovative projects**.
 
-🔭 **I'm currently working on:** Strengthening my AI, Machine Learning, and Data Science skills through practical projects.
-🌱 **I'm currently learning:** Advanced Python, NumPy, Pandas, PyTorch, and Machine Learning.
-💡 **Areas of Interest:** Artificial Intelligence, Machine Learning, Data Science, Python .
+🔭 **I'm currently working on:** Strengthening my AI, Machine Learning, and Data Science skills through practical projects.<br>
+🌱 **I'm currently learning:** Advanced Python, NumPy, Pandas, PyTorch, and Machine Learning.<br>
+💡 **Areas of Interest:** Artificial Intelligence, Machine Learning, Data Science, and Python.<br>
 ⚡ **Fun fact:** I enjoy transforming ideas into practical solutions and believe that continuous learning is the key to growth.
 
   
