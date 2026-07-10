@@ -1,15 +1,15 @@
-# 💫 Hi 👋, I'm Vishakha Jadhav
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+# 💫 Hi 👋, I'm Vishakha Jadhav👋
 
-Email Me 👉 ✉️ **jvishakha950@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+I am a **Computer Engineering graduate** with a strong interest in **Artificial Intelligence, Machine Learning, and Data Science**. I am passionate about leveraging technology to solve real-world problems and continuously expanding my knowledge through hands-on projects and practical learning. My technical interests include **Python, AI/ML, Data Science**.
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** jvishakha950@gmail.com
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+📧 **Email:** **[jvishakha950@gmail.com](mailto:jvishakha950@gmail.com)**
+I am always open to discussing **entry-level roles, collaborations, and innovative projects**.
+
+🔭 **I'm currently working on:** Strengthening my AI, Machine Learning, and Data Science skills through practical projects.
+🌱 **I'm currently learning:** Advanced Python, NumPy, Pandas, PyTorch, and Machine Learning.
+💡 **Areas of Interest:** Artificial Intelligence, Machine Learning, Data Science, Python .
+⚡ **Fun fact:** I enjoy transforming ideas into practical solutions and believe that continuous learning is the key to growth.
+
   
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vishakhaj_2004) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vishakhaj) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jvishakha950@gmail.com) 
